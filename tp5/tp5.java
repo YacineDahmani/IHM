@@ -2,6 +2,8 @@ package tp5;
 
 import javax.swing.*;
 import java.awt.*;
+import java.awt.event.ActionEvent;
+import java.awt.event.ActionListener;
 
 public class tp5 {
     public static void main(String[] args) {
@@ -39,9 +41,31 @@ public class tp5 {
         JPanel rightPanel = new JPanel(null);
         rightPanel.setBackground(Color.YELLOW);
         rightPanel.setBounds(267, 100, 133, 300);
-        JButton button = new JButton("Send");
+        JButton button = new JButton("Click me");
         button.setBounds(43, 255, 80, 30);
         rightPanel.add(button);
+        button.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent event) {
+                if (event.getSource() == button) {
+                    JFrame newframe = new JFrame("Clicked");
+                    newframe.setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
+
+                    JLabel message = new JLabel();
+                    message.setText("You clicked me");
+                    message.setHorizontalAlignment(SwingConstants.CENTER);
+                    message.setVerticalAlignment(SwingConstants.CENTER);
+                    message.setFont(new Font("MV Boli", Font.BOLD, 30));
+                    message.setForeground(Color.GREEN);
+                    newframe.add(message);
+
+                    newframe.setSize(400, 400);
+                    newframe.setResizable(false);
+                    newframe.setLocationRelativeTo(null);
+                    newframe.setVisible(true);
+                }
+            }
+        });
 
         container.add(topPanel);
         container.add(leftPanel);
