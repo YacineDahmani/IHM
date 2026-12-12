@@ -2,30 +2,35 @@ import java.awt.*;
 import javax.swing.*;
 import javax.swing.border.Border;
 
-public class tp3 { 
-    public static void main(String[] args) { 
-        JFrame f = new JFrame("TP3"); 
-        f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE); 
-        f.setSize(400, 400); 
-        f.setLayout(null); 
-        
-        ImageIcon icon = new ImageIcon("D:\\UNI\\IHM\\tp3\\7756321.png"); 
-        
-        Image scaledImage = icon.getImage().getScaledInstance(150, 150, java.awt.Image.SCALE_SMOOTH); 
+public class tp3 {
+    public static void main(String[] args) {
+        JFrame frame = new JFrame("TP3");
+        frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        frame.setSize(450, 450);
+        frame.setLayout(null);
+        frame.getContentPane().setBackground(new Color(248, 250, 252));
+
+        ImageIcon icon = new ImageIcon("D:\\UNI\\IHM\\tp3\\embleme.jpg");
+        Image scaledImage = icon.getImage().getScaledInstance(140, 140, Image.SCALE_SMOOTH);
         ImageIcon scaledIcon = new ImageIcon(scaledImage);
-        
-        JLabel lab = new JLabel(); 
-        lab.setText("This is TP3"); 
-        lab.setBounds(75, 75, 250, 250); 
-        lab.setBackground(Color.LIGHT_GRAY); 
-        lab.setOpaque(true); 
-        
-        lab.setIcon(scaledIcon); 
-        
-        Border border = BorderFactory.createLineBorder(Color.pink, 3); 
-        lab.setBorder(border); 
-        
-        f.add(lab); 
-        f.setVisible(true); 
-    } 
+
+        JLabel label = new JLabel();
+        label.setText("Ceci est le TP3");
+        label.setBounds(95, 85, 260, 260);
+        label.setBackground(new Color(226, 232, 240));
+        label.setForeground(new Color(30, 41, 59));
+        label.setFont(new Font("SansSerif", Font.BOLD, 16));
+        label.setOpaque(true);
+        label.setHorizontalAlignment(SwingConstants.CENTER);
+        label.setHorizontalTextPosition(SwingConstants.CENTER);
+        label.setVerticalTextPosition(SwingConstants.BOTTOM);
+        label.setIcon(scaledIcon);
+
+        Border border = BorderFactory.createLineBorder(new Color(217, 119, 6), 4);
+        label.setBorder(border);
+
+        frame.add(label);
+        frame.setLocationRelativeTo(null);
+        frame.setVisible(true);
+    }
 }

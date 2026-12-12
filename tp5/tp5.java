@@ -9,58 +9,61 @@ public class tp5 {
     public static void main(String[] args) {
         JFrame frame = new JFrame("TP5");
         frame.setTitle("TP5");
-        frame.setSize(400, 400);
+        frame.setSize(480, 420);
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         frame.setResizable(false);
         frame.setLayout(null);
-        frame.getContentPane().setBackground(Color.LIGHT_GRAY);
+        frame.getContentPane().setBackground(new Color(241, 245, 249));
 
         JPanel topPanel = new JPanel(null);
-        topPanel.setBackground(Color.LIGHT_GRAY);
-        topPanel.setBounds(0, 0, 400, 100);
+        topPanel.setBackground(new Color(30, 41, 59));
+        topPanel.setBounds(0, 0, 480, 80);
         JLabel titleLabel = new JLabel("JAVA", SwingConstants.CENTER);
-        titleLabel.setFont(new Font("MV Boli", Font.BOLD, 30));
-        titleLabel.setForeground(Color.GREEN);
-        titleLabel.setBounds(0, 0, 400, 100);
+        titleLabel.setFont(new Font("SansSerif", Font.BOLD, 28));
+        titleLabel.setForeground(new Color(56, 189, 248));
+        titleLabel.setBounds(0, 0, 480, 80);
 
         JPanel leftPanel = new JPanel(null);
-        leftPanel.setBackground(Color.CYAN);
-        leftPanel.setBounds(0, 100, 133, 300);
+        leftPanel.setBackground(new Color(224, 242, 254));
+        leftPanel.setBounds(0, 80, 130, 340);
 
         JPanel centerPanel = new JPanel(null);
         centerPanel.setBackground(Color.WHITE);
-        centerPanel.setBounds(133, 100, 134, 300);
-        ImageIcon originalIcon = new ImageIcon("tp5/7756321.png");
-        Image scaledImage = originalIcon.getImage().getScaledInstance(90, 90, Image.SCALE_SMOOTH);
-        JLabel imageLabel = new JLabel("image", new ImageIcon(scaledImage), SwingConstants.CENTER);
+        centerPanel.setBounds(130, 80, 200, 340);
+        ImageIcon originalIcon = new ImageIcon("tp5/illustration.jpg");
+        Image scaledImage = originalIcon.getImage().getScaledInstance(110, 110, Image.SCALE_SMOOTH);
+        JLabel imageLabel = new JLabel("Image", new ImageIcon(scaledImage), SwingConstants.CENTER);
+        imageLabel.setFont(new Font("SansSerif", Font.BOLD, 14));
+        imageLabel.setForeground(new Color(30, 41, 59));
         imageLabel.setHorizontalTextPosition(SwingConstants.CENTER);
         imageLabel.setVerticalTextPosition(SwingConstants.BOTTOM);
-        imageLabel.setBounds(0, 0, 134, 300);
+        imageLabel.setBounds(0, 0, 200, 310);
 
         JPanel rightPanel = new JPanel(null);
-        rightPanel.setBackground(Color.YELLOW);
-        rightPanel.setBounds(267, 100, 133, 300);
-        JButton button = new JButton("Click me");
-        button.setBounds(43, 255, 80, 30);
+        rightPanel.setBackground(new Color(254, 243, 199));
+        rightPanel.setBounds(330, 80, 150, 340);
+        JButton button = new JButton("Cliquez ici");
+        button.setBounds(20, 240, 110, 34);
+        button.setBackground(new Color(37, 99, 235));
+        button.setForeground(Color.WHITE);
+        button.setFocusPainted(false);
         button.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent event) {
                 if (event.getSource() == button) {
-                    JFrame newframe = new JFrame("Clicked");
-                    newframe.setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
+                    JFrame newFrame = new JFrame("Clic");
+                    newFrame.setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
+                    newFrame.getContentPane().setBackground(new Color(240, 253, 244));
 
-                    JLabel message = new JLabel();
-                    message.setText("You clicked me");
-                    message.setHorizontalAlignment(SwingConstants.CENTER);
-                    message.setVerticalAlignment(SwingConstants.CENTER);
-                    message.setFont(new Font("MV Boli", Font.BOLD, 30));
-                    message.setForeground(Color.GREEN);
+                    JLabel message = new JLabel("Vous avez cliqué", SwingConstants.CENTER);
+                    message.setFont(new Font("SansSerif", Font.BOLD, 24));
+                    message.setForeground(new Color(16, 185, 129));
 
-                    newframe.setSize(400, 400);
-                    newframe.setResizable(false);
-                    newframe.add(message);
-                    newframe.setLocationRelativeTo(null);
-                    newframe.setVisible(true);
+                    newFrame.setSize(380, 300);
+                    newFrame.setResizable(false);
+                    newFrame.add(message);
+                    newFrame.setLocationRelativeTo(null);
+                    newFrame.setVisible(true);
                 }
             }
         });
@@ -74,6 +77,7 @@ public class tp5 {
         frame.add(centerPanel);
         frame.add(rightPanel);
 
+        frame.setLocationRelativeTo(null);
         frame.setVisible(true);
     }
 }
