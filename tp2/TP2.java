@@ -5,7 +5,7 @@ import javax.swing.JFrame;
 import javax.swing.JLabel;
 import javax.swing.SwingConstants;
 
-public class TP2 {
+public class tp2 {
     public static void main(String[] args) {
         JFrame frame = new JFrame("TP2");
         frame.setTitle("TP2");
