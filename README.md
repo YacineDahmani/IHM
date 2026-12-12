@@ -6,6 +6,6 @@
 
 ## Compile and run / Compiler et exécuter
 
-**English:** Open a terminal in the project folder. For example, compile TP1 with `javac tp1/TP1.java`, then run it with `java -cp . TP1`. Do the same for the other TP folders.
+**English:** Open a terminal in the project folder. Compile a TP with `javac tp1/tp1.java`, then run it with `java tp1.tp1`. Replace `tp1` with the TP number you want to run.
 
-**Français :** Ouvrez un terminal dans le dossier du projet. Par exemple, compilez TP1 avec `javac tp1/TP1.java`, puis lancez-le avec `java -cp . TP1`. Faites de même pour les autres dossiers TP.
+**Français :** Ouvrez un terminal dans le dossier du projet. Compilez un TP avec `javac tp1/tp1.java`, puis lancez-le avec `java tp1.tp1`. Remplacez `tp1` par le numéro du TP souhaité.
